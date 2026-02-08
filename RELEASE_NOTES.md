@@ -2,6 +2,18 @@
 
 ## 1.0.13
 
+### Improvements
+
+- **WMO-386 table data alignment**: Updated labels, code forms, and priorities in `tables.en.json` and `tables.fr.json` to match the official WMO-No. 386 specification more closely
+  - Corrected T1 labels (e.g., V → "National data", Y → "GRIB regional use", K → "CREX")
+  - Added proper FM code form references (e.g., FM 44 ICEAN, FM 45 IAC, FM 50 WINTEM, FM 57 RADOF)
+  - Adjusted priority values for better relevance sorting
+
+### Tests
+
+- **WMO-386 compliance test suite** (`wmo386-compliance.test.ts`): 225 tests covering all T1 categories, country codes, area designators, reference times, ii ranges, C1/C2 ambiguity, invalid inputs, and real-world examples
+- **Decision tree branch coverage** (`branch-coverage.test.ts`): 46 tests ensuring every structural branch in the TTAAII resolution tree is exercised — T2 resolution (9), A1 resolution (5), A2 resolution (6), ii resolution (5), C1/C2 disambiguation (4), BUFR C6 subtypes (10), CREX C7 subtypes (7)
+
 ---
 
 ## 1.0.12
