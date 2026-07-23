@@ -325,4 +325,4 @@ npm start
 
 ## License
 
-MIT
+PolyForm Noncommercial 1.0.0 — see [LICENSE](LICENSE). Free for noncommercial use; commercial use requires a license from Softwarity — contact [francois@hhdev.fr](mailto:francois@hhdev.fr).
