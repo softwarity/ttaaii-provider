@@ -12,7 +12,9 @@
     "sourceMap": true,
     "outDir": "./dist",
     "rootDir": "./src",
-    "lib": ["ES2020"],
+    "lib": [
+      "es2022"
+    ],
     "types": ["node", "vitest/globals"]
   },
   "include": ["src/**/*"],
