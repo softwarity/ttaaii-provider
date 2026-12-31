@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+---
+
+## 2.0.2
+
 ### Fixes
 
 - **`TtaaiiProvider.version` is right again**: 2.0.1 was published saying 2.0.0.
