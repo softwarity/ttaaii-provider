@@ -2,6 +2,16 @@
 
 ## NEXT RELEASE
 
+First 2.x version on npm: 2.0.0 was tagged but never published there, and this one carries its changes.
+
+### Licensing
+
+- **Relicensed under PolyForm Noncommercial 1.0.0** - the project was under MIT until 1.0.13. It stays free for noncommercial use; commercial use now requires a license from Softwarity, see the README. Versions already published keep their MIT license.
+
+### Fixes
+
+- `package.json` names its repository, which npm requires to verify the provenance of the package.
+
 ---
 
 ## 2.0.0

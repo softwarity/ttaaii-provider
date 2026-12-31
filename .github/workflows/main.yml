@@ -176,6 +176,15 @@ jobs:
         with:
           name: package
           path: ${{ runner.temp }}/pack
+      # npm refuses a provenance whose repository is not the one package.json
+      # names, and says so only at publish time, once the tag is out.
+      - name: package.json names this repository
+        run: |
+          url=$(jq -r '.repository | if type == "object" then .url else . end // ""' package.json | sed -E 's#^git\+##; s#\.git$##')
+          if [ "$url" != "https://github.com/${GITHUB_REPOSITORY}" ]; then
+            echo "::error::package.json: repository.url is '$url', npm expects https://github.com/${GITHUB_REPOSITORY}"
+            exit 1
+          fi
       # Bumps package.json and its lock, renames "## NEXT RELEASE" to the new
       # version, commits and tags, all locally.
       - name: Version, release notes, commit and tag
