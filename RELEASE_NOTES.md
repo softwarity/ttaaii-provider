@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+---
+
+## 2.0.0
+
 ### Licensing
 
 - **Relicensed under PolyForm Noncommercial 1.0.0** - the project was under MIT until 1.0.13. It stays free for noncommercial use; commercial use now requires a license from Softwarity, see the README. Versions already published keep their MIT license.
