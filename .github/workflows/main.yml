@@ -83,7 +83,8 @@ jobs:
     environment: release
     permissions:
       contents: read
-      actions: read
+      # The approval is read, and the site deployed again.
+      actions: write
       # npm trusted publishing, and its provenance.
       id-token: write
     steps:
@@ -239,3 +240,8 @@ jobs:
             sleep $((i * 5))
           done
           echo "## Released $VERSION" >> "$GITHUB_STEP_SUMMARY"
+      # The site carries the version, and [skip ci] kept it from being built.
+      - name: Deploy the site on the new version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-demo.yml --ref main -R "$GITHUB_REPOSITORY"
