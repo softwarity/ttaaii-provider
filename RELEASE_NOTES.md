@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+---
+
+## 2.0.1
+
 First 2.x version on npm: 2.0.0 was tagged but never published there, and this one carries its changes.
 
 ### Licensing
