@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+### Licensing
+
+- **Relicensed under PolyForm Noncommercial 1.0.0** - the project was under MIT until 1.0.13. It stays free for noncommercial use; commercial use now requires a license from Softwarity, see the README. Versions already published keep their MIT license.
+
 ### Security
 
 - **Published without a stored token** - the package now reaches npm through trusted publishing: npm accepts it only from this repository's release job, once approved, with its provenance. Nothing changes in how it is used.
