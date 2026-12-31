@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+### Fixes
+
+- **`require('@softwarity/ttaaii-provider')` works**: it returned an empty object. The CommonJS file is now `dist/ttaaii-provider.cjs`, which Node reads as such. Nothing changes for `import`.
+
 ---
 
 ## 2.0.2

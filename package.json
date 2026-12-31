@@ -3,14 +3,14 @@
   "version": "2.0.2",
   "description": "WMO TTAAII code completion provider - UI agnostic",
   "type": "module",
-  "main": "./dist/ttaaii-provider.cjs.js",
+  "main": "./dist/ttaaii-provider.cjs",
   "module": "./dist/ttaaii-provider.es.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/ttaaii-provider.es.js",
-      "require": "./dist/ttaaii-provider.cjs.js"
+      "require": "./dist/ttaaii-provider.cjs"
     },
     "./tables.en.json": "./tables.en.json",
     "./tables.fr.json": "./tables.fr.json"

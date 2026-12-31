@@ -13,7 +13,9 @@ export default defineConfig({
     lib: {
       entry: resolve(__dirname, 'src/index.ts'),
       name: 'TtaaiiProvider',
-      fileName: (format) => `ttaaii-provider.${format}.js`,
+      // .cjs: the package is "type": "module", where Node reads any .js as ESM.
+      fileName: (format) =>
+        format === 'cjs' ? 'ttaaii-provider.cjs' : `ttaaii-provider.${format}.js`,
       formats: ['es', 'cjs', 'umd']
     },
     rollupOptions: {
